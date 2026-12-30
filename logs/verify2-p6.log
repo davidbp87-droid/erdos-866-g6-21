@@ -1,0 +1,2 @@
+verify2 N=21 T=29 tuples=257754 unique_masks=257249
+p6 NO_WITNESS elapsed_cpu 203.77

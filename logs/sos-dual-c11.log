@@ -1,0 +1,4 @@
+DUAL N=21 T=29 c=11 d=2 |O|=10 masks=257249 SZ=2097152
+done Dprev 20/21 elapsed_cpu 0.24
+done Dprev 21/21 elapsed_cpu 0.25
+NO_WITNESS dual c=11 d=2 elapsed_cpu 0.25

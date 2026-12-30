@@ -1,0 +1,13 @@
+N=21 T=29 c=3 q=11 masks=257249 SZ=2097152
+done Cprev 20/210 elapsed_cpu 0.26
+done Cprev 40/210 elapsed_cpu 0.51
+done Cprev 60/210 elapsed_cpu 0.77
+done Cprev 80/210 elapsed_cpu 1.03
+done Cprev 100/210 elapsed_cpu 1.27
+done Cprev 120/210 elapsed_cpu 1.50
+done Cprev 140/210 elapsed_cpu 1.80
+done Cprev 160/210 elapsed_cpu 2.12
+done Cprev 180/210 elapsed_cpu 2.36
+done Cprev 200/210 elapsed_cpu 2.60
+done Cprev 210/210 elapsed_cpu 2.71
+NO_WITNESS split c=3 q=11 elapsed_cpu 2.71

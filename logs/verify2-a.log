@@ -1,0 +1,13 @@
+verify2 N=21 T=29 tuples=257754 unique_masks=257249
+p0 NO_WITNESS elapsed_cpu 0.04
+p1 NO_WITNESS elapsed_cpu 0.01
+p2 NO_WITNESS elapsed_cpu 0.28
+p3 NO_WITNESS elapsed_cpu 2.71
+p4 NO_WITNESS elapsed_cpu 15.36
+p5 NO_WITNESS elapsed_cpu 65.06
+d13 NO_WITNESS elapsed_cpu 0.00
+d12 NO_WITNESS elapsed_cpu 0.01
+d11 NO_WITNESS elapsed_cpu 0.25
+d10 NO_WITNESS elapsed_cpu 2.39
+d9 NO_WITNESS elapsed_cpu 16.62
+d8 NO_WITNESS elapsed_cpu 67.33

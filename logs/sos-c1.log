@@ -1,0 +1,3 @@
+N=21 T=29 c=1 q=9 masks=257249 SZ=2097152
+done Cprev 1/1 elapsed_cpu 0.02
+NO_WITNESS split c=1 q=9 elapsed_cpu 0.02
